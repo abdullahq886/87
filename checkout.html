@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/emblem.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reserve pet supplies for in-store collection at Pak Pets Hospital, Johar Town Lahore." />
+    <title>Reserve Items | Pak Pets Hospital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/assets/checkout-D7s-OpYZ.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/shared-B7jcEqce.js">
+    <link rel="stylesheet" crossorigin href="/assets/shared-P-fz9ij4.css">
+  </head>
+  <body>
+    <div class="announcement-bar">
+      <div class="container announcement-inner">
+        <p><span class="dot"></span> All pet services under one roof &nbsp;&bull;&nbsp; Call or WhatsApp <a class="announce-link" href="https://wa.me/923043515333" target="_blank" rel="noopener">0304 3515333</a> for appointments</p>
+      </div>
+    </div>
+
+    <header id="site-header"></header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h1>Reserve Your Items</h1>
+          <p class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <a href="shop.html">Shop</a> <span>/</span> <span>Reserve</span></p>
+        </div>
+      </section>
+
+      <section class="checkout-section">
+        <div class="container checkout-grid">
+          <form class="checkout-form reveal" id="checkout-form" novalidate>
+            <div class="checkout-block">
+              <h3>1. Your Details</h3>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="co-first">First Name</label>
+                  <input id="co-first" type="text" placeholder="Ahmed" required />
+                </div>
+                <div class="form-field">
+                  <label for="co-last">Last Name</label>
+                  <input id="co-last" type="text" placeholder="Raza" required />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="co-phone">Phone / WhatsApp</label>
+                <input id="co-phone" type="tel" placeholder="03xx xxxxxxx" required />
+              </div>
+              <div class="form-field">
+                <label for="co-email">Email (optional)</label>
+                <input id="co-email" type="email" placeholder="you@example.com" />
+              </div>
+            </div>
+
+            <div class="checkout-block">
+              <h3>2. How Would You Like Them?</h3>
+              <label class="pay-option">
+                <input type="radio" name="fulfilment" value="pickup" checked />
+                <span>🏪 Collect in store — 258A, near Khokhar Chowk, Johar Town, Lahore</span>
+              </label>
+              <label class="pay-option">
+                <input type="radio" name="fulfilment" value="delivery" />
+                <span>🛵 Home delivery in Lahore (we'll confirm the charges on call)</span>
+              </label>
+              <div class="form-field">
+                <label for="co-notes">Notes (optional)</label>
+                <textarea id="co-notes" rows="3" placeholder="e.g. Please keep the food sealed, I'll pick up after 6pm"></textarea>
+              </div>
+            </div>
+
+            <div class="checkout-block">
+              <h3>3. Payment</h3>
+              <p class="pay-note">Pay when you collect or on delivery — cash, card or bank transfer. No online payment is taken on this website.</p>
+              <label class="pay-option">
+                <input type="radio" name="payment" value="cash" checked />
+                <span>💵 Cash</span>
+              </label>
+              <label class="pay-option">
+                <input type="radio" name="payment" value="card" />
+                <span>💳 Card</span>
+              </label>
+              <label class="pay-option">
+                <input type="radio" name="payment" value="transfer" />
+                <span>🏦 Bank Transfer</span>
+              </label>
+            </div>
+          </form>
+
+          <aside class="order-summary reveal">
+            <h3>Your Items</h3>
+            <div id="summary-items"></div>
+            <div class="summary-rows">
+              <div class="summary-row total"><span>Estimated Total</span><strong id="sum-total">PKR 0</strong></div>
+            </div>
+            <button class="btn btn-primary btn-block" id="place-order" type="button">Send Reservation Request</button>
+            <a href="shop.html" class="continue-link">Continue browsing the store</a>
+          </aside>
+        </div>
+      </section>
+
+      <footer class="footer"></footer>
+    </main>
+
+  </body>
+</html>
